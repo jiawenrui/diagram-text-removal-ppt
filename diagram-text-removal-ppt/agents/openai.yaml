@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagram Text PPT"
+  short_description: "Clean diagrams and rebuild PPT slides"
+  default_prompt: "Use $diagram-text-removal-ppt to remove text from technical diagram images, rebuild 16:9 PowerPoint slides, and re-add labels/formulas."
